@@ -1,0 +1,14 @@
+transformers
+sentencepiece
+accelerate
+torch
+requests
+scikit-learn
+gradio
+beautifulsoup4
+pypdf
+pandas
+numpy
+matplotlib
+reportlab
+python-pptx
